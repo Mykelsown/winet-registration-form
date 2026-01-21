@@ -1,0 +1,231 @@
+#root {
+  max-width: 80%;
+  margin: 0 auto;
+  padding: 1rem;
+  text-align: center;
+}
+
+/* REGISTER PAGE STYLING */
+/* ---------------------- */
+/* ---M--Y--K--E--L--S--- */
+/* ---------------------- */
+/* BUTTON STYLING */
+.button {
+  padding: 9px 18px;
+  background-color: #00f0ff;
+  font-size: 1.05rem;
+  color: black;
+  font-weight: 700;
+}
+
+.button:hover {
+  background-color: #00d1cc;
+}
+
+.button a {
+  font-weight: 700;
+  color: black;
+}
+
+/* HEADER STYLING */
+.title {
+  color: #00f0ff;
+  font-size: 1.7rem;
+  text-transform: uppercase;
+}
+
+.title span {
+  display: block;
+  color: #fff;
+  text-transform: capitalize;
+}
+
+.header-text-1 {
+  color: rgb(224, 224, 224);
+  font-size: 0.9rem;
+}
+
+.header-text-2,
+.data span, 
+.fee-card p:nth-child(3) {
+  color: rgb(172, 172, 172);
+  font-size: 0.8rem;
+}
+
+.header-fee-text {
+  color: #00f0ff;
+  font-size: 1.2rem;
+}
+
+/* DETAILS STYLING + FORM STYLING */
+.details,
+#form {
+  display: flex;
+  place-items: center;
+}
+
+/* CARD STYLING */
+.card {
+  width: 100%;
+  height: auto;
+  background-color: #202438;
+  margin: 45px 0px;
+  padding: 0px 35px 20px;
+  place-items: start;
+  gap: 15px;
+}
+
+.card,
+.inner-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 15px;
+  box-shadow: 0px 0px 2px #00f0ff;
+}
+
+.inner-card-cont {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  gap: 30px;
+}
+
+.inner-card {
+  background-color: #010207;
+  width: 100%;
+  align-items: start;
+  padding: 10px 15px;
+  gap: 10px;
+}
+
+.inner-card span {
+  font-size: 0.9rem;
+  color: rgb(172, 172, 172);
+}
+
+.card h2 {
+  text-transform: capitalize;
+  margin-left: -5px;
+  font-size: 1.4rem;
+}
+
+.card h3 {
+  color: #00f0ff;
+  font-size: 1rem;
+  text-transform: uppercase;
+  font-weight: 500;
+  margin-top: 10px !important;
+}
+
+.card p {
+  font-weight: 700;
+}
+
+.card h3,
+.card p {
+  margin: 0px;
+}
+
+.card .button {
+  place-self: center;
+  margin: 10px 0px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;
+}
+
+.series-1 {
+  text-transform: capitalize !important;
+  font-size: 1.25rem !important;
+}
+
+/* FORM STYLING */
+.data {
+  display: flex;
+  flex-direction: column;
+  place-items: start;
+  gap: 3px;
+  width: 100%;
+}
+
+.data > input,
+.data select,
+.xp-styling,
+.current-skills {
+  border-radius: 10px;
+  border: none;
+  padding: 15px 5px;
+  font-size: 15px;
+  width: 100%;
+  background-color: #010207;
+  color: white;
+  box-shadow: 0px 0px 2px #ffffff;
+  outline: none;
+}
+
+.data input:focus,
+.data select:focus,
+.xp-styling:active,
+.current-skills:focus {
+  box-shadow: 0px 0px 2px #00f0ff;
+}
+
+.current-skills {
+  height: 70px;
+}
+
+.data div {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  place-items: start;
+  gap: 10px;
+}
+
+.xp-styling {
+  display: flex;
+  gap: 5px;
+}
+
+.xp-styling input {
+  accent-color: #00f0ff;
+}
+
+.note-card {
+  border: 1px solid rgb(248, 176, 43);
+  background-color: rgba(248, 179, 50, 0.226);
+  color: rgb(240, 223, 76);
+  border-radius: 10px;
+  padding: 10px 3px;
+  font-size: 0.8rem;
+}
+
+.fee-card {
+  background-color: #06eeff18;
+  border: 1px solid #00f0ff;
+  border-radius: 10px;
+  padding: 15px 10px;
+  place-self: center;
+}
+
+.fee-card p:nth-child(1) {
+  text-transform: uppercase;
+  font-weight: 400;
+}
+
+.fee-card p:nth-child(2) {
+  color: #00f0ff;
+  font-size: 2rem;
+  margin: 5px 0px;
+}
+
+
+
+#agreeCommunication {
+  accent-color: #00f0ff;
+}
