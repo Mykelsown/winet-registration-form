@@ -4,7 +4,7 @@ import Form from "../components/form"
 
 export default function Register() {
   return(
-    <div>
+    <div className="register">
       <Header />
       <Details />
       <Form />

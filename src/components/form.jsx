@@ -25,18 +25,20 @@ function PersonalInfo() {
   return (
     <>
       <h3 className="series-1">Personal information</h3>
-      <Data>
-        <label htmlFor="firtsname">
-          First Name <span style={{ color: "#00f0ff" }}>*</span>
-        </label>
-        <input type="text" id="firtsname" />
-      </Data>
-      <Data>
-        <label htmlFor="lastname">
-          Last Name <span style={{ color: "#00f0ff" }}>*</span>
-        </label>
-        <input type="text" id="lastname" />
-      </Data>
+      <div className="layer-1">
+        <Data>
+          <label htmlFor="firtsname">
+            First Name <span style={{ color: "#00f0ff" }}>*</span>
+          </label>
+          <input type="text" id="firtsname" />
+        </Data>
+        <Data>
+          <label htmlFor="lastname">
+            Last Name <span style={{ color: "#00f0ff" }}>*</span>
+          </label>
+          <input type="text" id="lastname" />
+        </Data>
+      </div>
       <Data>
         <label htmlFor="email">
           Email Address <span style={{ color: "#00f0ff" }}>*</span>

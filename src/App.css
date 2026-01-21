@@ -1,14 +1,14 @@
 #root {
-  max-width: 80%;
+  max-width: 1280px;
   margin: 0 auto;
   padding: 1rem;
   text-align: center;
 }
 
-/* REGISTER PAGE STYLING */
 /* ---------------------- */
 /* ---M--Y--K--E--L--S--- */
 /* ---------------------- */
+
 /* BUTTON STYLING */
 .button {
   padding: 9px 18px;
@@ -35,7 +35,7 @@
 }
 
 .title span {
-  display: block;
+  display: inline-block;
   color: #fff;
   text-transform: capitalize;
 }
@@ -46,7 +46,7 @@
 }
 
 .header-text-2,
-.data span, 
+.data span,
 .fee-card p:nth-child(3) {
   color: rgb(172, 172, 172);
   font-size: 0.8rem;
@@ -89,6 +89,17 @@
   align-items: center;
   width: 100%;
   gap: 30px;
+}
+
+.layer-1 {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 25px;
+}
+
+.inner-card-cont .layer-1 {
+  margin-left: -30px;
 }
 
 .inner-card {
@@ -209,8 +220,9 @@
   background-color: #06eeff18;
   border: 1px solid #00f0ff;
   border-radius: 10px;
-  padding: 15px 10px;
+  padding: 25px 10px;
   place-self: center;
+  width: 100%;
 }
 
 .fee-card p:nth-child(1) {
@@ -224,8 +236,153 @@
   margin: 5px 0px;
 }
 
-
-
 #agreeCommunication {
   accent-color: #00f0ff;
+}
+
+/* TABLET SCREEN */
+@media (min-width: 750px) {
+  /* REGISTER PAGE STYLING */
+  .register {
+    width: 80%;
+    place-self: center;
+  }
+
+  /* HEADER STYLING */
+  .title {
+    color: #00f0ff;
+    font-size: 2.2rem;
+    text-transform: uppercase;
+  }
+
+  .header-text-1 {
+    font-size: 1.4rem;
+  }
+
+  .header-text-2,
+  .data span,
+  .fee-card p:nth-child(3) {
+    font-size: 1.1rem;
+  }
+
+  .header-fee-text {
+    font-size: 1.4rem;
+  }
+
+  /* BUTTON STYLING */
+  .button {
+    font-size: 1.35rem;
+    padding: 13.5px 27px;
+  }
+
+  /* CARD STYLING */
+  .card {
+    gap: 20px;
+  }
+
+  .inner-card-cont {
+    gap: 35px;
+  }
+
+  .inner-card {
+    gap: 12px;
+  }
+
+  .card h2 {
+    margin-left: -6px;
+    font-size: 1.7rem;
+  }
+
+  .card h3 {
+    font-size: 1.2rem;
+  }
+
+  .card p {
+    font-size: 1.1rem;
+  }
+
+  .list {
+    gap: 12px;
+  }
+
+  .series-1 {
+    text-transform: capitalize !important;
+    font-size: 1.5rem !important;
+  }
+}
+
+/* LAPTOP SCREEN */
+@media (min-width: 1024px) {
+  /* HEADER STYLING */
+  .title {
+    color: #00f0ff;
+    font-size: 3rem;
+    text-transform: uppercase;
+  }
+
+  .header-fee-text {
+    font-size: 1.5rem;
+  }
+
+  /* BUTTON STYLING */
+  .button {
+    font-size: 1.35rem;
+    padding: 18px 36px;
+  }
+
+  /* CARD STYLING */
+  .card {
+    gap: 20px;
+  }
+
+  .inner-card-cont {
+    gap: 35px;
+  }
+
+  .inner-card {
+    gap: 12px;
+    /* width: 50%; */
+  }
+
+  .layer-1 {
+    flex-direction: row;
+    width: 100%;
+    gap: 25px;
+    padding: 0px 30px;
+    margin-left: -30px;
+  }
+
+  .layer-1 .inner-card:nth-child(2) {
+    margin-right: -30px;
+  }
+
+  .card h2 {
+    margin-left: -6px;
+    font-size: 1.7rem;
+  }
+
+  .card h3 {
+    font-size: 1.2rem;
+  }
+
+  .card p {
+    font-size: 1.1rem;
+  }
+
+  .list {
+    gap: 12px;
+  }
+
+  .series-1 {
+    text-transform: capitalize !important;
+    font-size: 1.5rem !important;
+  }
+
+  .data div {
+    flex-direction: row;
+  }
+
+  .fee-card p:nth-child(2) {
+    font-size: 3rem;
+  }
 }

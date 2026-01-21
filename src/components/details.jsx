@@ -6,15 +6,17 @@ export default function Details() {
       <Card>
         <h2>Program Details</h2>
         <div className="inner-card-cont">
-          <InnerCard>
-            <h3>Program duration</h3>
-            <p>3 Days</p>
-          </InnerCard>
-          <InnerCard>
-            <h3>MODE</h3>
-            <p>Physical & Online</p>
-            <span>Live Tutor + Practical Sessions</span>
-          </InnerCard>
+          <div className="layer-1">
+            <InnerCard>
+              <h3>Program duration</h3>
+              <p>3 Days</p>
+            </InnerCard>
+            <InnerCard>
+              <h3>MODE</h3>
+              <p>Physical & Online</p>
+              <span>Live Tutor + Practical Sessions</span>
+            </InnerCard>
+          </div>
           <InnerCard>
             <h3 className="series-1">What you'll learn</h3>
             <ul className="list">
