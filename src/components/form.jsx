@@ -31,7 +31,8 @@ export default function Form() {
       formData.email === "" ||
       formData.whatsAppNum === "" ||
       formData.experienced === "" ||
-      formData.currentXp === ""
+      formData.currentXp === "" ||
+      !formData.agreeCommunication
     ) {
       alert("Empty input field");
       throw new Error("Empty field");
