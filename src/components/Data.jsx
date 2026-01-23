@@ -1,5 +1,3 @@
-import { useState } from "react";
-
 function updateFormDataSingleChild(e, updater, children) {
   const name = children.props.htmlFor;
   updater((prevData) => ({ ...prevData, [name]: e.target.value }));
