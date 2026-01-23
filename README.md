@@ -1,16 +1,40 @@
-# React + Vite
+Project: WINET – 3-Day Web Design + AI Tutor Registration
+Type: React + Vite frontend module
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Overview
 
-Currently, two official plugins are available:
+This project is a standalone registration module built with React and Vite.
+It is designed to be embedded or deployed alongside an existing website.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Option A: Deploy as a separate page
 
-## React Compiler
+Upload the contents of the dist/ folder to the server
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Point a subpath or subdomain to it
+Example:
 
-## Expanding the ESLint configuration
+/register
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+register.yoursite.com
+
+Option B: Embed inside existing website
+
+The registration page can be embedded via:
+
+iframe
+
+reverse proxy
+
+static route integration
+
+Development Setup
+npm install
+npm run dev
+
+Production Build
+npm run build
+
+
+Output folder:
+
+dist/
