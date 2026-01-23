@@ -3,6 +3,7 @@ import Button from "./button";
 export default function Header() {
   return (
     <div className="header">
+      <img src="winet_logo.png" alt="winet-logo" className="logo" />
       <h1 className="title">
         winet coding school
         <span>3-Day Online Web Design + AI Integration Tutor</span>
