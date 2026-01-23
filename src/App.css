@@ -19,7 +19,11 @@
 }
 
 .button:hover {
-  background-color: #00d1cc;
+  background-color: #07fcf8;
+}
+
+.button:active {
+  translate: 0px -1.5px;
 }
 
 .button a {
@@ -212,15 +216,17 @@
   background-color: rgba(248, 179, 50, 0.226);
   color: rgb(240, 223, 76);
   border-radius: 10px;
-  padding: 10px 3px;
+  padding: 10px 4px;
   font-size: 0.8rem;
+  width: 100%;
 }
 
 .fee-card {
   background-color: #06eeff18;
   border: 1px solid #00f0ff;
   border-radius: 10px;
-  padding: 25px 10px;
+  padding: 25px 2px;
+  margin-left: 5px;
   place-self: center;
   width: 100%;
 }
@@ -238,6 +244,26 @@
 
 #agreeCommunication {
   accent-color: #00f0ff;
+}
+
+/* SUBMISSION STATUS STYLING */
+.success div,
+.failed div {
+  width: 200px;
+  height: 150px;
+  border-radius: 15px;
+}
+
+.success div {
+  background-color: #02a7b3;
+  color: #8ef7ff;
+  border: 1px solid #00f0ff;
+}
+
+.failed div {
+  background-color: rgb(247, 62, 62);
+  color: rgb(253, 165, 165);
+  border: 1px solid #ec0a0a;
 }
 
 /* TABLET SCREEN */
@@ -384,5 +410,9 @@
 
   .fee-card p:nth-child(2) {
     font-size: 3rem;
+  }
+
+  .note-card {
+    padding: 10px 0px;
   }
 }
